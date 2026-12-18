@@ -49,7 +49,7 @@ flowchart TD
 
 ## Organização prevista
 
-Diretórios numerados por seção, documentos de cenário compartilhados, especificações e ferramentas de geração quando necessárias. A estrutura definitiva será estabelecida com o roadmap; não criar diretórios ou materiais antecipadamente.
+Diretórios numerados por seção, documentos de cenário compartilhados, especificações e ferramentas de geração quando necessárias. Criar diretórios e materiais conforme o escopo autorizado.
 
 Priorizar slides sóbrios e minimalistas, com fundo branco, texto escuro, cores funcionais e uma ideia central por estado visual. Representar planilhas, e-mails e conversas por abstrações legíveis. Usar GIFs quando a evolução temporal for relevante, sem efeitos decorativos. Não exigir produção cinematográfica ou formato de shorts.
 
@@ -59,4 +59,6 @@ As regras operacionais estão em [AGENTS.md](AGENTS.md). O [Class Material](http
 
 ## Estado atual
 
-Governança, identidade visual, exercícios e roadmap homologados. [Cenário inicial](cenario_ficticio/contexto.md) e [especificação do módulo 01](01_primeiro_contato/especificacao.md) preparados para homologação. Mídias e agente profissional ainda não produzidos.
+Governança, identidade visual, exercícios e roadmap homologados. O [piloto](01_primeiro_contato/especificacao.md) baseado no [cenário inicial](cenario_ficticio/contexto.md) foi homologado e integrado na [PR #5](https://github.com/repiazza/Eventos_Producao/pull/5). É a referência visual, pedagógica e operacional do curso.
+
+A [especificação do módulo 02](02_comunicacao/especificacao.md) foi homologada. Pacote produzido para auditoria e homologação humana. O assistente profissional permanece um produto futuro.

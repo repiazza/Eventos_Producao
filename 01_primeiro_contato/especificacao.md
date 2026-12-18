@@ -1,6 +1,6 @@
 # Módulo 01 — Primeiro contato
 
-Especificação de produção para homologação. Cobertura: 01.01–01.08 e EX01. Fonte canônica: [contexto](../cenario_ficticio/contexto.md). Aplicar [AGENTS.md](../AGENTS.md). Plataforma operacional: ChatGPT em computador; conceitos independentes da interface. Não apresentar simulação como captura real. Se não houver acesso a captura verificada, usar representação explicitamente ilustrativa e registrar a limitação para homologação.
+Especificação e pacote homologados. Piloto integrado na PR #5. Cobertura: 01.01–01.08 e EX01. Fonte canônica: [contexto](../cenario_ficticio/contexto.md). Aplicar [AGENTS.md](../AGENTS.md). Plataforma operacional: ChatGPT em computador; conceitos independentes da interface. Não apresentar simulação como captura real. Se não houver acesso a captura verificada, usar representação explicitamente ilustrativa e registrar a limitação para homologação.
 
 ## Inventário obrigatório
 
