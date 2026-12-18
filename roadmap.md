@@ -66,7 +66,7 @@ Diretório: `02_comunicacao/`. [Especificação homologada](02_comunicacao/espec
 
 ### 03 — Tradução contextual
 
-Diretório previsto: `03_traducao/`
+Diretório: `03_traducao/`. [Especificação homologada](03_traducao/especificacao.md)
 
 **Objetivo:** Reconhecer ambiguidades e preservar o significado profissional.
 
@@ -302,7 +302,7 @@ Diretório previsto: `11_consolidacao/`
 
 ## Controle de cobertura
 
-119 unidades pedagógicas, 11 módulos e 11 exercícios finais. Módulo 01 homologado e integrado na PR #5. Módulo 02 com especificação homologada e pacote produzido para auditoria humana. Módulos 03 a 11 aguardam especificação e produção. A quantidade de mídias será determinada pela necessidade didática, não pela contagem de unidades.
+119 unidades pedagógicas, 11 módulos e 11 exercícios finais. Módulo 01 homologado e integrado na PR #5. Módulo 02 homologado e integrado na PR #6. Módulo 03 com especificação homologada e pacote produzido para auditoria humana. Módulos 04 a 11 aguardam especificação e produção. A quantidade de mídias será determinada pela necessidade didática, não pela contagem de unidades.
 
 ## Revisão pedagógica desta versão
 
@@ -310,6 +310,6 @@ Preservados os 11 módulos e IDs da proposta inicial. Explicitados privacidade a
 
 ## Próximas etapas
 
-1. Auditar o pacote do módulo 02 usando o piloto homologado como referência.
+1. Auditar o pacote do módulo 03 usando o piloto homologado como referência.
 2. Após eventuais correções, submeter à homologação e integração humanas.
 3. Aguardar especificação homologada e autorização própria para o próximo módulo.
