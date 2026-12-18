@@ -51,10 +51,12 @@ flowchart TD
 
 Diretórios numerados por seção, documentos de cenário compartilhados, especificações e ferramentas de geração quando necessárias. A estrutura definitiva será estabelecida com o roadmap; não criar diretórios ou materiais antecipadamente.
 
-Priorizar slides objetivos, legíveis e demonstrações práticas. Usar GIFs quando a evolução temporal for relevante. Não exigir produção cinematográfica ou formato de shorts.
+Priorizar slides sóbrios e minimalistas, com fundo branco, texto escuro, cores funcionais e uma ideia central por estado visual. Representar planilhas, e-mails e conversas por abstrações legíveis. Usar GIFs quando a evolução temporal for relevante, sem efeitos decorativos. Não exigir produção cinematográfica ou formato de shorts.
+
+Cada módulo constitui um pacote de produção completo, com exercício profissional simples ao final, arquivos de apoio quando necessários e critérios de validação. O objetivo é resolver problemas com autonomia, não memorizar prompts.
 
 As regras operacionais estão em [AGENTS.md](AGENTS.md). O [Class Material](https://github.com/repiazza/Class_Material) é referência metodológica, não fonte de conteúdo deste curso nem alvo de alterações.
 
 ## Estado atual
 
-Governança inicial proposta. Roadmap definitivo, cenário, especificações, mídias e agente profissional ainda não homologados ou produzidos.
+Governança inicial integrada; refinamento visual e exercícios propostos. Roadmap definitivo, cenário, especificações, mídias e agente profissional ainda não homologados ou produzidos.
