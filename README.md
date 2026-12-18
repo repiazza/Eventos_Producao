@@ -8,7 +8,7 @@ Desenvolver autonomia para solicitar, contextualizar, questionar, corrigir e val
 
 A aprendizagem parte de situações práticas, começando pela tradução de uma planilha fictícia simplificada. Os conceitos são introduzidos conforme a necessidade, por contraste entre solicitações e resultados. Os documentos evoluem ao longo de um cenário fictício coerente.
 
-## Trilha preliminar
+## Trilha pedagógica
 
 | Seção | Tema |
 |---|---|
@@ -24,7 +24,7 @@ A aprendizagem parte de situações práticas, começando pela tradução de uma
 | 10 | Integrações e automações |
 | 11 | Consolidação da autonomia |
 
-A divisão é preliminar. O futuro roadmap.md estabelecerá as unidades pedagógicas e sua progressão após homologação. Uma unidade não corresponde necessariamente a uma mídia.
+O [roadmap.md](roadmap.md) homologado estabelece as 119 unidades pedagógicas e os 11 exercícios. Uma unidade não corresponde necessariamente a uma mídia.
 
 ## Responsabilidades
 
@@ -59,4 +59,4 @@ As regras operacionais estão em [AGENTS.md](AGENTS.md). O [Class Material](http
 
 ## Estado atual
 
-Governança inicial integrada; refinamento visual e exercícios propostos. Roadmap definitivo, cenário, especificações, mídias e agente profissional ainda não homologados ou produzidos.
+Governança, identidade visual, exercícios e roadmap homologados. [Cenário inicial](cenario_ficticio/contexto.md) e [especificação do módulo 01](01_primeiro_contato/especificacao.md) preparados para homologação. Mídias e agente profissional ainda não produzidos.
