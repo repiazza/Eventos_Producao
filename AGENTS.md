@@ -34,6 +34,13 @@ Se a especificação estiver incompleta ou contraditória, solicite deliberaçã
 
 ## Diretrizes visuais
 
+As mídias devem priorizar a demonstração visual das operações e de seus efeitos. Quando uma atividade envolver a transformação de um documento, planilha ou conversa, representar seus estados relevantes, evitando substituir a demonstração por uma sucessão de descrições textuais.
+
+- Preservar a continuidade espacial e semântica dos elementos visuais entre estados de uma demonstração.
+- Utilizar abstrações de interfaces, documentos e planilhas semanticamente fiéis.
+- Dimensionar o tempo de permanência dos quadros conforme sua carga de leitura e compreensão.
+- Não confundir minimalismo visual com ausência de elementos demonstrativos.
+
 - Slides objetivos, legíveis, com hierarquia clara, contraste adequado e texto em tamanho confortável.
 - Priorize documentos, planilhas, solicitações e resultados em vez de ornamentação cinematográfica.
 - Utilize imagens estáticas quando suficientes; GIFs quando a sequência temporal contribuir efetivamente.
