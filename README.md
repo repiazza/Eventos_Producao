@@ -61,4 +61,4 @@ As regras operacionais estão em [AGENTS.md](AGENTS.md). O [Class Material](http
 
 Governança, identidade visual, exercícios e roadmap homologados. O [piloto](01_primeiro_contato/especificacao.md) baseado no [cenário inicial](cenario_ficticio/contexto.md) foi homologado e integrado na [PR #5](https://github.com/repiazza/Eventos_Producao/pull/5). É a referência visual, pedagógica e operacional do curso.
 
-A [especificação do módulo 02](02_comunicacao/especificacao.md) foi homologada. Pacote produzido para auditoria e homologação humana. O assistente profissional permanece um produto futuro.
+O [módulo 02](02_comunicacao/especificacao.md) foi homologado e integrado na [PR #6](https://github.com/repiazza/Eventos_Producao/pull/6). A [especificação do módulo 03](03_traducao/especificacao.md) foi homologada. Pacote produzido para auditoria humana. O assistente profissional permanece um produto futuro.

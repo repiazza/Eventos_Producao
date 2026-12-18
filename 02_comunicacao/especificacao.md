@@ -1,6 +1,6 @@
 # Módulo 02 — Comunicação e solicitações
 
-Especificação homologada com ADEQ-01 a ADEQ-04. Cobertura de 02.01 a 02.10 e EX02 conforme o [roadmap](../roadmap.md). Aplicar o [contrato operacional](../AGENTS.md) e usar o [piloto](../01_primeiro_contato/especificacao.md) como referência. Produção autorizada. Materiais sujeitos à auditoria humana.
+Especificação homologada com ADEQ-01 a ADEQ-04. Cobertura de 02.01 a 02.10 e EX02 conforme o [roadmap](../roadmap.md). Aplicar o [contrato operacional](../AGENTS.md) e usar o [piloto](../01_primeiro_contato/especificacao.md) como referência. Pacote homologado e integrado na PR #6.
 
 ## Objetivo e situação profissional
 

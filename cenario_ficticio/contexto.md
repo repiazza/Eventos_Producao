@@ -40,3 +40,14 @@ A planilha de revisão traduzida contém uma única alteração numérica intenc
 ## Continuidade
 
 Usar estes dados como referência para as mídias e arquivos do módulo. Alterações futuras de escopo devem ser registradas explicitamente; não sobrescrever silenciosamente dados anteriores. Os demais documentos serão definidos nos módulos pertinentes.
+
+## Extensão documental do módulo 03
+
+O [rider fictício](../03_traducao/apoio/rider_en.docx) do International Live Experience detalha a lista original. A [tradução de referência](../03_traducao/apoio/rider_pt.docx) mantém os mesmos requisitos.
+
+- **Origem na planilha.** R-01 retoma o palco principal (1 pc) e R-02 retoma os 200 m de barreiras temporárias de perímetro. São os mesmos itens. Não somar as quantidades nem incluir o adicional de bastidores do EX01.
+- **Novos requisitos.** R-01 exige manter o acesso B desobstruído durante a primeira etapa da entrada de equipamentos. R-03 só permite acesso da equipe por B após liberação da produção. Manter a passagem livre não autoriza a entrada.
+- **Definição local.** Apenas neste rider, load-in designa exclusivamente a entrada de equipamentos. Em R-01, main stage designa o palco e first stage indica a primeira etapa.
+- **Pendências.** R-02 deixa o tipo físico da barreira a confirmar com o autor. A hipótese de grade no piloto não especifica o equipamento. R-03 não informa se a liberação já ocorreu.
+
+Os códigos S-11 a S-13, a baia C, o ponto D e a medida fictícia de passagem pertencem apenas ao EX03. Não constituem instruções reais nem parâmetros normativos ou de segurança.
