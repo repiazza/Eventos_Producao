@@ -1,1 +1,60 @@
 # Eventos_Producao
+
+Material educacional em português brasileiro sobre inteligência artificial aplicada à direção de produção de eventos. Destina-se a profissionais experientes na área, sem exigir formação técnica em IA.
+
+## Objetivo
+
+Desenvolver autonomia para solicitar, contextualizar, questionar, corrigir e validar resultados de IA em atividades profissionais. Não formar especialistas em engenharia de prompts nem substituir o julgamento do diretor de produção.
+
+A aprendizagem parte de situações práticas, começando pela tradução de uma planilha fictícia simplificada. Os conceitos são introduzidos conforme a necessidade, por contraste entre solicitações e resultados. Os documentos evoluem ao longo de um cenário fictício coerente.
+
+## Trilha preliminar
+
+| Seção | Tema |
+|---|---|
+| 01 | Primeiro contato |
+| 02 | Comunicação e solicitações |
+| 03 | Tradução contextual |
+| 04 | Planilhas |
+| 05 | E-mails, documentos e relatórios |
+| 06 | Orçamentos e fornecedores |
+| 07 | Cronogramas e gestão de produção |
+| 08 | Investigação e tomada de decisões |
+| 09 | Contexto e agentes especializados |
+| 10 | Integrações e automações |
+| 11 | Consolidação da autonomia |
+
+A divisão é preliminar. O futuro roadmap.md estabelecerá as unidades pedagógicas e sua progressão após homologação. Uma unidade não corresponde necessariamente a uma mídia.
+
+## Responsabilidades
+
+- Renato e Educação PSCi: concepção pedagógica, especificações e auditoria.
+- Codex: produção técnica dos materiais conforme especificação homologada e autorização de execução.
+- Renato: homologação e integração das PRs.
+- Futuro assistente profissional: produto distinto, destinado ao aluno; não se confunde com o Codex produtor de conteúdo.
+
+## Fluxo de produção
+
+```mermaid
+flowchart TD
+ A[Concepção e roadmap] --> B[Especificação do pacote]
+ B --> C[Homologação e autorização humanas]
+ C --> D[Produção pelo Codex]
+ D --> E[Autoauditoria e PR]
+ E --> F[Revisão humana]
+ F -->|Correções| D
+ F -->|Homologação| G[Merge humano]
+ G --> H[Próximo pacote]
+```
+
+## Organização prevista
+
+Diretórios numerados por seção, documentos de cenário compartilhados, especificações e ferramentas de geração quando necessárias. A estrutura definitiva será estabelecida com o roadmap; não criar diretórios ou materiais antecipadamente.
+
+Priorizar slides objetivos, legíveis e demonstrações práticas. Usar GIFs quando a evolução temporal for relevante. Não exigir produção cinematográfica ou formato de shorts.
+
+As regras operacionais estão em [AGENTS.md](AGENTS.md). O [Class Material](https://github.com/repiazza/Class_Material) é referência metodológica, não fonte de conteúdo deste curso nem alvo de alterações.
+
+## Estado atual
+
+Governança inicial proposta. Roadmap definitivo, cenário, especificações, mídias e agente profissional ainda não homologados ou produzidos.
