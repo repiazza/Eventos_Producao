@@ -17,6 +17,10 @@ A concepção pedagógica e as decisões de escopo pertencem ao responsável hum
 - Utilize português brasileiro e terminologia contextualizada. Sinalize traduções ambíguas; não invente equivalências definitivas.
 - Use dados fictícios, identificados como tais. Não utilize dados pessoais ou comerciais reais sem autorização.
 
+## Exercícios de consolidação
+
+Cada módulo termina com um exercício profissional simples, com enunciado, arquivos de apoio quando necessários, resultado esperado e critérios de validação. Avalie autonomia e confiabilidade, não memorização de prompts. Separe a solução de referência do enunciado e não imponha uma única formulação de pedido. Inclua o exercício na PR do módulo conforme especificação homologada.
+
 ## Produção por pacotes
 
 1. Confirme a base Git, o escopo autorizado, os identificadores das unidades e a especificação homologada.
@@ -35,7 +39,10 @@ Se a especificação estiver incompleta ou contraditória, solicite deliberaçã
 - Utilize imagens estáticas quando suficientes; GIFs quando a sequência temporal contribuir efetivamente.
 - Preserve estados intermediários significativos, tempo de leitura e continuidade entre quadros.
 - Identifique simulações de interface e respostas ilustrativas; não as apresente como capturas ou execuções reais.
-- Não fixe resolução, duração ou formato definitivo antes da especificação visual homologada.
+- Adote fundo branco, texto escuro, tipografia ampla, espaços em branco e cores discretas com função semântica. Uma ideia central por slide ou estado visual; evite painéis densos, efeitos cinematográficos e ornamentação.
+- Represente planilhas, e-mails, documentos e conversas por abstrações legíveis, com poucas informações representativas. Use capturas reais quando ensinar operações da interface; identifique simulações. Não omita dados necessários à compreensão nem altere o significado dos documentos.
+- Padrão inicial proposto: 1920 × 1080, PNG para estáticos e GIF para sequências. A especificação homologada pode ajustar formato e resolução; a duração deve permitir leitura confortável.
+- Produza todas as mídias de um módulo em um único pacote autorizado, sem exigir aprovação imagem por imagem.
 - Quando houver geração programática, preserve scripts e instruções necessários à reprodução dentro do escopo autorizado.
 
 ## Validação
