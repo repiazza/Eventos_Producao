@@ -1,6 +1,6 @@
 # Roadmap educacional — IA aplicada à produção de eventos
 
-Versão 0.2 — proposta para homologação humana.
+Versão 0.2 homologada por Renato; revisão pontual 0.2.1 para especificação do piloto e ajuste do EX01.
 
 ## Finalidade e limites
 
@@ -12,13 +12,13 @@ Cada módulo corresponde a um pacote completo, com diretório previsto, especifi
 
 ## Continuidade do cenário
 
-Usar um evento fictício internacional como fio condutor: planilha em inglês → tradução contextual → planilha operacional → demandas de e-mails → orçamento → cronograma → decisões → conhecimento profissional → acompanhamento. No módulo 11, transferir a aprendizagem para outro evento fictício. O cenário canônico será especificado separadamente; não inventar dados definitivos nesta etapa. Introduzir privacidade antes de arquivos reais e aprofundá-la no módulo 10. Introduzir verificação desde o primeiro contato e aprofundá-la no módulo 08. Não confundir repetição intencional de uma competência em novo contexto com duplicação de conteúdo.
+Usar um evento fictício internacional como fio condutor: planilha em inglês → tradução contextual → planilha operacional → demandas de e-mails → orçamento → cronograma → decisões → conhecimento profissional → acompanhamento. No módulo 11, transferir a aprendizagem para outro evento fictício. Consultar o [cenário canônico inicial](cenario_ficticio/contexto.md). Reservar evento auxiliar para os módulos 07 e 09 e evento inédito para o módulo 11. Introduzir privacidade antes de arquivos reais e aprofundá-la no módulo 10. Introduzir verificação desde o primeiro contato e aprofundá-la no módulo 08. Não confundir repetição intencional de uma competência em novo contexto com duplicação de conteúdo.
 
 ## Trilha pedagógica
 
 ### 01 — Primeiro contato
 
-Diretório previsto: `01_primeiro_contato/`
+Diretório: `01_primeiro_contato/`. [Inventário e especificação do pacote](01_primeiro_contato/especificacao.md).
 
 **Objetivo:** Realizar uma primeira tarefa útil e conferir o resultado.
 
@@ -35,7 +35,7 @@ Diretório previsto: `01_primeiro_contato/`
 
 **Material de referência:** Planilha fictícia em inglês, com cerca de 12 itens, quantidades, unidades e observações.
 
-**EX01 — Exercício:** Traduzir outra pequena planilha, baixar o resultado e identificar uma inadequação.
+**EX01 — Exercício:** Traduzir outra pequena planilha, baixar e conferir o resultado sem exigir erro; em seguida identificar e corrigir uma inadequação controlada em arquivo complementar.
 
 **Critério de conclusão:** Anexa somente dados apropriados, obtém o arquivo, preserva valores e corrige um erro. A primeira demonstração é guiada e usa apenas dados fictícios; os cuidados de privacidade antecedem qualquer envio real.
 
@@ -302,7 +302,7 @@ Diretório previsto: `11_consolidacao/`
 
 ## Controle de cobertura
 
-119 unidades pedagógicas, 11 módulos e 11 exercícios finais. Todos os módulos aguardam especificação e produção. A quantidade de mídias será determinada pela necessidade didática, não pela contagem de unidades.
+119 unidades pedagógicas, 11 módulos e 11 exercícios finais. Módulo 01 com especificação preparada para homologação; demais módulos aguardam especificação. Todos aguardam produção. A quantidade de mídias será determinada pela necessidade didática, não pela contagem de unidades.
 
 ## Revisão pedagógica desta versão
 
@@ -310,8 +310,8 @@ Preservados os 11 módulos e IDs da proposta inicial. Explicitados privacidade a
 
 ## Próximas etapas
 
-1. Homologar este roadmap.
-2. Definir cenário fictício canônico e especificação do módulo 01.
+1. Roadmap v0.2 homologado.
+2. Homologar cenário fictício inicial e especificação do módulo 01.
 3. Homologar especificação e autorizar produção integral do módulo.
 4. Autoauditoria do Codex, PR, auditoria humana e merge.
 5. Ajustar o padrão com base no piloto antes dos módulos seguintes.
